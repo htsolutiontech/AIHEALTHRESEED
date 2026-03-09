@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthV MedTech Ecosystem - MVP 2026</title>
+    <style>
+        :root {
+            --primary: #004a99;
+            --secondary: #28a745;
+            --danger: #dc3545;
+            --warning: #ffc107;
+            --dark: #343a40;
+            --light: #f4f7f6;
+        }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; display: flex; height: 100vh; background: var(--light); }
+        
+        /* Sidebar Navigation */
+        nav { width: 260px; background: var(--dark); color: white; padding: 20px; display: flex; flex-direction: column; }
+        nav h1 { font-size: 1.2rem; color: var(--warning); border-bottom: 1px solid #555; padding-bottom: 10px; }
+        nav a { color: #ccc; text-decoration: none; padding: 12px; margin: 5px 0; border-radius: 5px; transition: 0.3s; }
+        nav a:hover, nav a.active { background: var(--primary); color: white; }
+        
+        /* Main Content */
+        main { flex: 1; padding: 25px; overflow-y: auto; }
+        .card { background: white; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); padding: 20px; margin-bottom: 25px; }
+        .status-badge { padding: 4px 8px; border-radius: 4px; font-size: 0.8rem; font-weight: bold; }
+        
+        /* Specific Components */
+        .scribe-box { border: 1px solid #ddd; background: #fafafa; padding: 15px; height: 150px; overflow-y: auto; margin-bottom: 15px; font-style: italic; }
+        table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        table th, table td { text-align: left; padding: 12px; border-bottom: 1px solid #eee; }
+        
+        .ai-label { font-size: 0.75rem; color: var(--danger); text-transform: uppercase; font-weight: bold; border: 1px solid var(--danger); padding: 2px 5px; display: inline-block; margin-bottom: 10px; }
+        .footer-legal { font-size: 0.8rem; color: #777; margin-top: 20px; border-top: 1px solid #ddd; padding-top: 10px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <h1>HEALTHV MEDTECH @BinhMinhAI</h1>
+        <p style="font-size: 0.7rem; color: #888;">Version 1.0.2 - Chiến lược 2026</p>
+        <a href="#dao-tao" class="active">① Đào Tạo AI Y Tế</a>
+        <a href="#scribe">② AI Ambient Scribe</a>
+        <a href="#datalake">③ Dataset & Data Lake</a>
+        <div style="margin-top: auto; font-size: 0.8rem;">
+            <p>● Cloud: VNG HCM Region</p>
+            <p>● Pháp lý: Luật AI 134/2025</p>
+        </div>
+    </nav>
+
+    <main>
+        <section id="dao-tao" class="card">
+            <h2 style="color: var(--primary);">① Cổng Đào Tạo & Tư Vấn AI Y Tế</h2>
+            <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 20px;">
+                <div>
+                    <h4>Khóa học: Quản trị rủi ro AI trong Bệnh viện</h4>
+                    <p>Dành cho: Nhà quản lý, Bác sĩ trưởng khoa.</p>
+                    <div style="background: #e9ecef; padding: 10px; border-radius: 5px;">
+                        <strong>Nội dung:</strong> Phân loại rủi ro (High/Medium) theo chuẩn EU AI Act & Luật VN.
+                    </div>
+                </div>
+                <div style="border-left: 3px solid var(--warning); padding-left: 15px;">
+                    <h5>Tiến độ CME</h5>
+                    <div style="width: 100%; background: #ddd; height: 10px; border-radius: 5px;">
+                        <div style="width: 65%; background: var(--secondary); height: 10px; border-radius: 5px;"></div>
+                    </div>
+                    <p style="font-size: 0.9rem;">65% hoàn thành Module Pháp lý dữ liệu.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="scribe" class="card" style="border-top: 4px solid var(--danger);">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <h2 style="color: var(--danger);">② AI Ambient Scribe (Tiếng Việt)</h2>
+                <span class="status-badge" style="background: #fff3cd; color: #856404;">REC: Đang lắng nghe...</span>
+            </div>
+            
+            <div class="scribe-box">
+                [08:45] BS: Chào chị Lan, hôm nay chị thấy trong người thế nào?<br>
+                [08:45] BN: Tôi vẫn thấy hơi khó thở khi leo cầu thang, thưa bác sĩ...<br>
+                [08:46] BS: Có kèm theo đau tức ngực trái không?<br>
+                [08:46] BN: Có, đau nhói khoảng 2 phút rồi hết...
+            </div>
+
+            <div style="background: #f0f7ff; padding: 15px; border: 1px solid #bee5eb; border-radius: 5px;">
+                <span class="ai-label">AI Generated Draft</span>
+                <p><strong>Chẩn đoán sơ bộ (ICD-10):</strong> I20.9 - Cơn đau thắt ngực, không xác định.</p>
+                <p><strong>Kế hoạch:</strong> Chỉ định điện tâm đồ (ECG) và siêu âm tim Doppler.</p>
+                
+                <hr>
+                <div style="display: flex; gap: 10px;">
+                    <button style="background: var(--secondary); color: white; border: none; padding: 10px 15px; border-radius: 4px; cursor: pointer;">Xác nhận (Human Oversight)</button>
+                    <button style="background: white; border: 1px solid #ccc; padding: 10px 15px; border-radius: 4px;">Chỉnh sửa manual</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="datalake" class="card" style="border-top: 4px solid var(--dark);">
+            <h2 style="color: var(--dark);">③ Dataset & Data Lake Chuyên Khoa</h2>
+            <p style="font-size: 0.9rem; color: #666;">Kho dữ liệu đã được De-identified (Xóa danh tính) theo chuẩn DICOM PS3.15.</p>
+            
+            <table>
+                <thead>
+                    <tr style="background: #f8f9fa;">
+                        <th>Mã Dataset</th>
+                        <th>Loại dữ liệu</th>
+                        <th>Quy mô</th>
+                        <th>Tiêu chuẩn</th>
+                        <th>Hành động</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>VN-CARDIO-001</strong></td>
+                        <td>Ảnh siêu âm tim</td>
+                        <td>5,000 ca</td>
+                        <td>FHIR / DICOM</td>
+                        <td><button style="color: var(--primary); background: none; border: 1px solid var(--primary); cursor: pointer;">Đăng ký Sandbox</button></td>
+                    </tr>
+                    <tr>
+                        <td><strong>VN-DERMA-005</strong></td>
+                        <td>Ảnh nội soi da</td>
+                        <td>12,000 ảnh</td>
+                        <td>SNOMED CT</td>
+                        <td><button style="color: var(--primary); background: none; border: 1px solid var(--primary); cursor: pointer;">Đăng ký Sandbox</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <footer class="footer-legal">
+            <strong>TUÂN THỦ PHÁP LÝ:</strong> Hệ thống vận hành theo cơ chế <em>Human-in-the-loop</em>. Mọi dữ liệu lâm sàng được lưu trữ tại máy chủ Việt Nam, mã hóa AES-256. Bác sĩ chịu trách nhiệm cuối cùng đối với mọi quyết định chuyên môn dựa trên gợi ý từ AI.
+        </footer>
+    </main>
+
+</body>
+</html>
